@@ -33,4 +33,11 @@ Welcome to the DF-ACE-A wiki!
 
 <img width="1080" height="2340" alt="推送设置" src="https://github.com/user-attachments/assets/912b369a-b848-4424-9446-6091975bfdd1" />
 
+<img width="2195" height="1443" alt="运行图示" src="https://github.com/user-attachments/assets/17d8d4ff-55f0-44bb-9d26-ea12d3727213" />
+
+<img width="2414" height="1935" alt="运行日志" src="https://github.com/user-attachments/assets/de35ffae-3898-4a7c-80cb-1aebf632461c" />
+
+<img width="2197" height="1154" alt="运行日志" src="https://github.com/user-attachments/assets/c57e3240-d4b2-4b7f-a806-297b03d1775c" />
+
+
 

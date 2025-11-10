@@ -39,5 +39,7 @@ Welcome to the DF-ACE-A wiki!
 
 <img width="2197" height="1154" alt="运行日志" src="https://github.com/user-attachments/assets/c57e3240-d4b2-4b7f-a806-297b03d1775c" />
 
+<img width="555" height="273" alt="bilitool作者赞赏码" src="https://github.com/user-attachments/assets/f90634e8-cb2b-4af0-af88-dcd8da737eac" />
+
 
 

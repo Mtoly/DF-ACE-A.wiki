@@ -29,5 +29,8 @@ Welcome to the DF-ACE-A wiki!
 
 <img width="1224" height="1649" alt="技术参数" src="https://github.com/user-attachments/assets/22ae0c92-ff09-45fa-9047-06c9065f45e3" />
 
+<img width="1546" height="869" alt="2233" src="https://github.com/user-attachments/assets/2f7bbc93-b116-4547-9bd4-b2eca981c23b" />
+
+<img width="1080" height="2340" alt="推送设置" src="https://github.com/user-attachments/assets/912b369a-b848-4424-9446-6091975bfdd1" />
 
 

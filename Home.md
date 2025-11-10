@@ -17,4 +17,8 @@ Welcome to the DF-ACE-A wiki!
 
 <img width="1188" height="359" alt="云免" src="https://github.com/user-attachments/assets/9fe3320f-dd1d-493c-9dce-7ea0adce3a9e" />
 
+<img width="1260" height="718" alt="云免原理" src="https://github.com/user-attachments/assets/297a1766-66e1-4ce5-b7ae-7b31333023d0" />
+
+<img width="1465" height="456" alt="云免原理" src="https://github.com/user-attachments/assets/332413fb-028e-4663-a19c-9ece30542358" />
+
 

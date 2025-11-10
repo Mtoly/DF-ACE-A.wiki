@@ -13,3 +13,5 @@ Welcome to the DF-ACE-A wiki!
 
 <img width="1335" height="361" alt="定向转换" src="https://github.com/user-attachments/assets/c02ad8c9-bb78-4a56-95ce-162e756e5f5e" />
 
+<img width="1470" height="665" alt="dns" src="https://github.com/user-attachments/assets/ccdf71b9-9350-4187-91e8-9cbc81f88bff" />
+

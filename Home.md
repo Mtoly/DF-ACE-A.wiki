@@ -6,3 +6,5 @@ Welcome to the DF-ACE-A wiki!
 <img width="1082" height="376" alt="访问正常网站" src="https://github.com/user-attachments/assets/2628fb19-ddb6-45d8-a967-a9496c7788ce" />
 
 <img width="1117" height="363" alt="访问免流网站" src="https://github.com/user-attachments/assets/f94cb5f7-e5ff-4ff0-9c84-77b98a82e289" />
+
+<img width="1148" height="333" alt="免流的核心原理" src="https://github.com/user-attachments/assets/059e3f28-4e3c-49c6-9a87-91890c620bff" />

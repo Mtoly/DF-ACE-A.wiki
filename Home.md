@@ -10,3 +10,6 @@ Welcome to the DF-ACE-A wiki!
 <img width="1148" height="333" alt="免流的核心原理" src="https://github.com/user-attachments/assets/059e3f28-4e3c-49c6-9a87-91890c620bff" />
 
 <img width="1317" height="350" alt="本地免流" src="https://github.com/user-attachments/assets/1cbd9db6-085f-482b-a8e8-771961dcb80d" />
+
+<img width="1335" height="361" alt="定向转换" src="https://github.com/user-attachments/assets/c02ad8c9-bb78-4a56-95ce-162e756e5f5e" />
+

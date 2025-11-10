@@ -21,10 +21,13 @@ Welcome to the DF-ACE-A wiki!
 
 <img width="1425" height="471" alt="云免原理" src="https://github.com/user-attachments/assets/97ecf7f1-cd7d-4562-bab5-8d41957130cb" />
 
-<img width="1465" height="456" alt="MT5700m-CN" src="https://github.com/Mtoly/MT5700M-CN/raw/main/images/mt5700m-cn.png" />
+<img width="583" height="334" alt="MT5700M-CN" src="https://github.com/user-attachments/assets/a2bbf022-8725-460e-a3e2-4682a6f8199d" />
 
-<img width="1465" height="456" alt="天线定义" src="https://github.com/Mtoly/MT5700M-CN/raw/main/images/antenna-define.png" />
+<img width="729" height="736" alt="天线定义" src="https://github.com/user-attachments/assets/c777f2bf-1aad-49f8-af68-2ff601335827" />
 
-<img width="1465" height="456" alt="技术参数" src="https://github.com/Mtoly/MT5700M-CN/raw/main/images/spec/0.png" />
+<img width="1224" height="1649" alt="技术参数" src="https://github.com/user-attachments/assets/23234a0b-0fda-4571-8880-e428cdddc45f" />
+
+<img width="1224" height="1649" alt="技术参数" src="https://github.com/user-attachments/assets/22ae0c92-ff09-45fa-9047-06c9065f45e3" />
+
 
 

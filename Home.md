@@ -41,5 +41,8 @@ Welcome to the DF-ACE-A wiki!
 
 <img width="555" height="273" alt="bilitool作者赞赏码" src="https://github.com/user-attachments/assets/f90634e8-cb2b-4af0-af88-dcd8da737eac" />
 
+<img width="456" height="355" alt="YxVM&NodeSeekDev" src="https://github.com/user-attachments/assets/2dfe9540-537e-42ac-9ad6-c397ea76c8bf" />
+
+
 
 
